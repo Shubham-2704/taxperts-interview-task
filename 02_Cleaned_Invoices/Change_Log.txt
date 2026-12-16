@@ -1,0 +1,46 @@
+CHANGE LOG - generated automatically by clean_invoices.py (no manual edits)
+Input: 35 invoices (raw_sample_invoices.csv), 33 payments (raw_sample_payments.csv)
+
+1. STANDARDISATION (changes made)
+   - Trimmed spaces / upper-cased invoice IDs: 0 value(s) changed
+   - Dates converted to YYYY-MM-DD: 0 value(s) changed (all already in this format)
+   - Amounts converted to numbers (symbols/commas removed): 0 value(s) changed
+
+2. INVOICE CHECKS (rows found)
+   - Exact duplicate rows removed: 0
+   - Duplicate invoice ID with different data: 0
+   - Missing amount: 0
+   - Negative amount: 0
+   - Zero amount: 0
+   - Missing invoice ID / client: 0
+   - Invalid issue / due date: 0
+   - Due date before issue date: 0
+   - Gaps in invoice number sequence: 0
+
+3. PAYMENT CHECKS (rows found)
+   - Exact duplicate payments removed: 0
+   - Payment for an unknown invoice: 0
+   - Missing / zero / negative payment amount: 0
+   - Duplicate payment ID: 0
+   - Paid before invoice issue date: 0
+   - Paid after due date (late): 8
+   - Invoice overpaid: 1
+
+4. COLUMNS ADDED TO Cleaned_Invoices.csv
+   source_row, flags, valid, amount_paid, payment_count, last_payment_date,
+   balance_due, payment_status (Paid / Partially Paid / Unpaid / Overpaid),
+   past_due_as_of, days_past_due (as of 2026-12-16)
+
+5. VALUES NOT CHANGED
+   - No monetary value was guessed, filled in or edited. Problems are flagged only.
+
+6. ROW-LEVEL ENTRIES
+   PMT-00001: PAYMENT FLAGGED PAID_AFTER_DUE_DATE (invoice INV-2025-0002)
+   PMT-00002: PAYMENT FLAGGED PAID_AFTER_DUE_DATE (invoice INV-2025-0002)
+   PMT-00004: PAYMENT FLAGGED PAID_AFTER_DUE_DATE (invoice INV-2025-0003)
+   PMT-00007: PAYMENT FLAGGED PAID_AFTER_DUE_DATE (invoice INV-2025-0014)
+   PMT-00019: PAYMENT FLAGGED PAID_AFTER_DUE_DATE (invoice INV-2025-0021)
+   PMT-00021: PAYMENT FLAGGED PAID_AFTER_DUE_DATE (invoice INV-2025-0025)
+   PMT-00022: PAYMENT FLAGGED PAID_AFTER_DUE_DATE (invoice INV-2025-0025)
+   PMT-00032: PAYMENT FLAGGED PAID_AFTER_DUE_DATE (invoice INV-2025-0035)
+   INV-2025-0027: FLAGGED OVERPAID

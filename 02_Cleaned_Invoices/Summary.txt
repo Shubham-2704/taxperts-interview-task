@@ -1,0 +1,23 @@
+Raw rows: 35
+Exact duplicates removed: 0
+Rows after de-duplication: 35
+Rows flagged: 1
+(a) Valid unique invoices: 35
+(b) Valid pre-tax total: 4221510.43
+Payments in file: 33
+Payments flagged: 8
+Total received (valid payments): 3049853.47
+Invoices Paid: 22
+Invoices Partially Paid: 2
+Invoices Unpaid: 10
+Invoices Overpaid: 1
+(c) Total valid outstanding (sum of positive balances): 1172073.73
+Of which past due as of 2026-12-16: 1172073.73
+Total overpaid (credit owed to clients): 416.77
+Missing invoice numbers in sequence: None
+GST: No GST column in dataset; amounts treated as pre-tax
+Verification: independent csv re-sum of total: 4221510.43
+Verification: matches pandas total: YES
+Verification: invoiced - received (csv): 1171656.96
+Verification: equals outstanding - overpaid (pandas): YES
+Verification: row reconciliation: 35 raw = 35 kept + 0 duplicates -> OK
