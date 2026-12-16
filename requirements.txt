@@ -1,1 +1,12 @@
-pandas
+# Python 3.15 – packages used in this assessment
+
+# Q2 – invoice cleaning and payment reconciliation (clean_invoices.py)
+pandas==3.1.2
+numpy==2.5.5
+
+# Q1 / Q3 – Word documents (Q1_Prompts.docx, 03_AI_Workflow_Report.docx)
+python-docx==1.2.0
+
+# Q1 – thumbnail image and video frames
+pillow==13.0.0
+imageio-ffmpeg==0.8.2
