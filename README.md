@@ -7,7 +7,7 @@ This repository contains my submission for all three questions.
 
 | # | Question | Folder | Status |
 |---|---|---|---|
-| Q1 | Prompt Engineering – Australian Property Video | [01_Property_Video](https://github.com/Shubham-2704/taxperts-interview-task/tree/main/01_Property_Video) | In progress |
+| Q1 | Prompt Engineering – Australian Property Video | [01_Property_Video](https://github.com/Shubham-2704/taxperts-interview-task/tree/main/01_Property_Video) | Complete |
 | Q2 | Accounting & Bookkeeping Data Cleaning | [02_Cleaned_Invoices](https://github.com/Shubham-2704/taxperts-interview-task/tree/main/02_Cleaned_Invoices) | Complete |
 | Q3 | AI Accuracy, Client Correspondence & Human-in-the-Loop Workflow | [03_AI_Workflow_Report](https://github.com/Shubham-2704/taxperts-interview-task/tree/main/03_AI_Workflow_Report) | Complete |
 
@@ -17,17 +17,20 @@ This repository contains my submission for all three questions.
 
 **What was asked:** turn the supplied property presentation into a 30–45 second MP4 promo with an AI presenter or narrated voice, smooth motion, image animation, at least one 360° / rotating-image effect, only facts from the presentation, and a clear call to action.
 
-**What was required for submission**
-1. Final MP4 video
-2. Initial prompt
-3. Improved prompt
-4. Brief explanation of how the refinements improved voice delivery, camera motion, visual consistency and viewer engagement
-
 **Files**
 | Deliverable | Link |
 |---|---|
-| Final video | _to be added_ |
-| Prompts + refinement notes | _to be added_ |
+| Final video (42.5 s, 1080p, AI voiceover) | [48 Wattle Grove Promo v3 Deck Scroll.mp4](https://github.com/Shubham-2704/taxperts-interview-task/blob/main/01_Property_Video/48%20Wattle%20Grove%20Promo%20v3%20Deck%20Scroll.mp4) |
+| Alternate version (44 s) | [48 Wattle Grove Promo v2.mp4](https://github.com/Shubham-2704/taxperts-interview-task/blob/main/01_Property_Video/48%20Wattle%20Grove%20Promo%20v2.mp4) |
+| Prompt, voiceover script and notes | [Q1_Prompts.docx](https://github.com/Shubham-2704/taxperts-interview-task/blob/main/01_Property_Video/Q1_Prompts.docx) |
+| Thumbnail (1280×720) | [Thumbnail.jpg](https://github.com/Shubham-2704/taxperts-interview-task/blob/main/01_Property_Video/Thumbnail.jpg) |
+| Source presentation | [Australian_Property_Source_Presentation (1).pptx](https://github.com/Shubham-2704/taxperts-interview-task/blob/main/01_Property_Video/Australian_Property_Source_Presentation%20%281%29.pptx) |
+
+**Summary**
+- Property: 48 Wattle Grove, Oakleigh South VIC 3167, a development site (approx. 811 m², up to 3 townhouses, subject to council approval).
+- AI voice: ElevenLabs, realistic 25–30-year-old female voice, warm Australian tone.
+- Video walks through the slides: property highlights → local sales evidence → proposed scheme → Harbourview Property, ending with a call to action (harbourviewproperty.com.au).
+- Only facts from the presentation are used; "STCA" and "dimensions approximate" are shown on screen.
 
 ---
 
@@ -97,7 +100,12 @@ python 02_Cleaned_Invoices/clean_invoices.py
 taxperts-interview-task/
 ├── README.md
 ├── requirements.txt
-├── 01_Property_Video/          (Q1 – to be added)
+├── 01_Property_Video/          (Q1)
+│   ├── 48 Wattle Grove Promo v3 Deck Scroll.mp4
+│   ├── 48 Wattle Grove Promo v2.mp4
+│   ├── Q1_Prompts.docx
+│   ├── Thumbnail.jpg
+│   └── Australian_Property_Source_Presentation (1).pptx
 ├── 02_Cleaned_Invoices/        (Q2)
 │   ├── clean_invoices.py
 │   ├── Cleaned_Invoices.csv
